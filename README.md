@@ -13,7 +13,7 @@
 
 ## Hey, I'm Anish 👋
 
-**Computer Science student @ SPPU, Pune &nbsp;|&nbsp; Full-Stack Developer &nbsp;|&nbsp; AI/ML Developer**
+**Computer Science student @ SPPU, Pune &nbsp;|&nbsp; Full-Stack Developer &nbsp;|&nbsp; AI/ML Developer&nbsp;|&nbsp; Founder @ Sphere Community**
 
 <p>
 I build production-grade software — not proof-of-concept demos.<br/>

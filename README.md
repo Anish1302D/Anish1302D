@@ -153,7 +153,7 @@ const anish = {
 
 <!-- ===== CONNECT ===== -->
 
-### 🤝 Connect
+### 🤝 Connect via
 
 [![GitHub](https://img.shields.io/badge/GitHub-Anish1302D-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Anish1302D)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Anish_Mogam-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/anish-mogam-33a2b6218)
